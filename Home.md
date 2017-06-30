@@ -7,3 +7,4 @@ Welcome to the sample-project wiki!
 **bold**  
 bold<br>
 bold2
+__italic__
