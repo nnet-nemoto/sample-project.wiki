@@ -26,3 +26,16 @@ _italic_
 |test|storing|
 |---|---|
 |1|2|
+
+
+|test|storing|
+|:---|:---|
+|1|2|
+
+|test|storing|
+|---:|---:|
+|1|2|
+
+|test|storing|
+|:---:|:---:|
+|1|2|
